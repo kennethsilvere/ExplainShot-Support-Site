@@ -1,0 +1,14 @@
+ExplainShot is an iPhone app that instantly explains anything you screenshot.
+
+Take a screenshot → tap Share → ExplainShot → get a clear explanation in seconds.
+
+It can:
+- Solve math problems step-by-step
+- Explain code and errors with fixes
+- Break down complex text into simple language
+
+No typing. No searching. No friction.
+
+It works like Photomath, but for everything.
+
+ExplainShot = Screenshot → Understand instantly.
